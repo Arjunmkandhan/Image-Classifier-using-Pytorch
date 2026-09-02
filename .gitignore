@@ -1,0 +1,40 @@
+# Python environments and bytecode
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle/
+
+# Downloaded datasets (large and/or subject to their own licences)
+dataset/*
+!dataset/.gitkeep
+data/
+downloads/
+
+# Trained weights, experiment output, and logs
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+runs/
+logs/
+
+# Tooling and editor files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
