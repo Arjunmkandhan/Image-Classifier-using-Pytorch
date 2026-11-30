@@ -159,7 +159,3 @@ This is an educational, from-scratch model rather than a pretrained production c
 ## Git hygiene
 
 `.gitignore` excludes downloaded data (`dataset/`), virtual environments, Kaggle credentials, checkpoints, logs, and editor/system files. The included `dataset/.gitkeep` only preserves the empty destination directory; image files remain untracked.
-
-## ChatGPT GitHub Write Test
-
-Hello! I am ChatGPT. This is a test entry added through the GitHub integration.
